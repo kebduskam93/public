@@ -1,3 +1,26 @@
+# O-TASK (PYTHON)
+
+# Shunday function yozing, u har xil valuelardan iborat array 
+# qabul qilsin va List ichidagi sonlar yigindisini hisoblab 
+# chiqqan javobni qaytarsin.
+# MASALAN: calculate_summary([10, "10", {son: 10}, true, 35]) return 45
+
+# Masalaning yeshimi:
+
+def calculate_summary(arr):
+    total = 0
+
+    for item in arr:
+        if type(item) in [int, float]:
+            total += item
+
+    return total
+
+
+result = calculate_summary([10, "10", {"son": 10}, True, 35])
+
+print(result)
+
 # M-TASK (PYTHON)
 
 # Shunday function yozing, u string qabul qilsin va string 
@@ -6,14 +29,14 @@
 # MASALAN: palindrom_check("dad") return True;  palindrom_check("son") return False;
 
 # Masalani yechimi:
-def palindrom_check(text):
-    return text == text[::-1]
+# def palindrom_check(text):
+#     return text == text[::-1]
 
 
-print(palindrom_check("dad"))   
-print(palindrom_check("son"))   
-print(palindrom_check("kiyik")) 
-print(palindrom_check("Omon"))  
+# print(palindrom_check("dad"))   
+# print(palindrom_check("son"))   
+# print(palindrom_check("kiyik")) 
+# print(palindrom_check("Omon"))  
 
 
 
