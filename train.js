@@ -1,3 +1,17 @@
+// P-TASK (NodeJS)
+
+// Shunday function yozing, u object qabul qilsin va arrayni object arrayga
+// otkazib arrayni qaytarsin qaytarsin.
+// MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
+
+// Masalaning yechimi:
+
+function objectToArray(obj) {
+  return Object.entries(obj);
+}
+
+console.log(objectToArray({ a: 10, b: 20 }));
+
 // N-TASK (NodeJS)
 
 // Shunday function yozing, u raqamlardan tashkil topgan array qabul qilsin va array
@@ -7,16 +21,16 @@
 //   {number: 3, square: 9}];
 // // Masalani yechimi:
 
-function getSquareNumbers(arr) {
-  return arr.map((num) => {
-    return {
-      number: num,
-      square: num * num
-    };
-  });
-}
+// function getSquareNumbers(arr) {
+//   return arr.map((num) => {
+//     return {
+//       number: num,
+//       square: num * num
+//     };
+//   });
+// }
 
-console.log(getSquareNumbers([1, 2, 3]));
+// console.log(getSquareNumbers([1, 2, 3]));
 
 // L-TASK (NodeJS)
 
